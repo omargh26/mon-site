@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Informatique | Omar Ghanjati</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/quiz.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <h1>Quiz Informatique</h1>
+        <p>Testez vos connaissances en développement web</p>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+        <section>
+            <h2>Questionnaire</h2>
+
+            <form id="quizForm">
+
+                <p><strong>1.</strong> HTML est :</p>
+                <label><input type="radio" name="q1" value="a"> Un langage de programmation</label><br>
+                <label><input type="radio" name="q1" value="b"> Un langage de balisage</label><br>
+                <label><input type="radio" name="q1" value="c"> Un SGBD</label><br><br>
+                <hr class="quiz-line">
+
+
+                <p><strong>2.</strong> CSS permet de :</p>
+                <label><input type="radio" name="q2" value="a"> Structurer le contenu</label><br>
+                <label><input type="radio" name="q2" value="b"> Styliser les pages web</label><br>
+                <label><input type="radio" name="q2" value="c"> Gérer la base de données</label><br><br>
+<hr class="quiz-line">
+
+                <p><strong>3.</strong> JavaScript est utilisé pour :</p>
+                <label><input type="radio" name="q3" value="a"> Le design</label><br>
+                <label><input type="radio" name="q3" value="b"> La programmation côté client</label><br>
+                <label><input type="radio" name="q3" value="c"> Le stockage des données</label><br><br>
+<hr class="quiz-line">
+
+                <p><strong>4.</strong> Angular est :</p>
+                <label><input type="radio" name="q4" value="a"> Un framework frontend</label><br>
+                <label><input type="radio" name="q4" value="b"> Un SGBD</label><br>
+                <label><input type="radio" name="q4" value="c"> Un langage backend</label><br><br>
+<hr class="quiz-line">
+
+                <p><strong>5.</strong> ASP.NET Core est utilisé pour :</p>
+                <label><input type="radio" name="q5" value="a"> Le frontend uniquement</label><br>
+                <label><input type="radio" name="q5" value="b"> Le backend web</label><br>
+                <label><input type="radio" name="q5" value="c"> Le design</label><br><br>
+
+                <button type="button" class="btn" onclick="corrigerQuiz()">
+                    Valider le quiz
+                </button>
+
+            </form>
+
+            <div id="resultat"></div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <p>&copy; 2025 - Omar Ghanjati</p>
+        <p>IIT | Sfax, Tunisie</p>
+
+        <div class="social-icons">
+             <a href="https://www.facebook.com/omar.ganjati.7/"><img src="images/facebook.png" alt="Facebook"></a>
+            <a href="https://www.linkedin.com/in/omar-ghanjeti-01a34a339/"><img src="images/linkedin.png" alt="LinkedIn"></a>
+            <a href="https://github.com/omargh26"><img src="images/github.png" alt="GitHub"></a>
+        </div>
+    </footer>
+
+</body>
+</html>
